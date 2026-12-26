@@ -1,4 +1,4 @@
-<p align="center"><picture><source srcset="assets/jade-dragon-flying-v2-pink.avif" type="image/avif"><img src="assets/jade-dragon-flying-v2-pink.webp" alt="Animated jade dragon breathing magical pink fire" width="846"></picture></p>
+<p align="center"><picture><source srcset="assets/jade-dragon-flying-v3-pink.avif" type="image/avif"><img src="assets/jade-dragon-flying-v3-pink.webp" alt="Animated jade dragon breathing magical pink fire" width="846"></picture></p>
 
 <h1 align="center"><img src="assets/Hi.gif" width="30px"> I'm Kartik J Hiremath</h1>
 <h3 align="center">Software engineer building observability for IBM Z and Power platforms.</h3>
