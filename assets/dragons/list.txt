@@ -1,0 +1,6 @@
+# The dragons that take turns at the top of the profile, one a day, in this order.
+# One line each: name of the two files in this folder (name.avif and name.webp) | what the picture shows
+ember-heart-v1 | A black dragon with embers glowing between its scales grows out of its burning heart, takes wing and breathes amber and pink fire
+midnight-gold-v1 | A dragon in deep blue and gold grows out of its beating heart, first golden bones, then sapphire skin, then scales, and breathes golden fire
+wraith-v1 | A dragon of old bones rises from dust around a heart full of ghost fire, spreads burning wings and breathes pink fire
+driftwood-v1 | Pieces of driftwood drift together and turn into a dragon with wings of autumn leaves, which breathes golden light until the wind takes its leaves

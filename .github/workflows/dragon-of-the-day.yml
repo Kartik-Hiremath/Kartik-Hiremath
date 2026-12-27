@@ -1,0 +1,39 @@
+# Every night a different dragon takes its place at the top of the profile.
+# The dragons and their order are in assets/dragons/list.txt; to add one, put its two files there and add a line.
+name: Dragon of the day
+on:
+  schedule:
+    - cron: '41 18 * * *'   # 00:11 in India (GitHub may start it somewhat later)
+  workflow_dispatch:
+    inputs:
+      dragon:
+        description: 'Name of a dragon, for example wraith (empty: the one whose turn it is today)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: dragon-of-the-day
+jobs:
+  change:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Change the dragon
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WISH: ${{ inputs.dragon }}
+        run: |
+          set -euo pipefail
+          files="repos/${GITHUB_REPOSITORY}/contents"
+          fetch() { gh api -H 'Accept: application/vnd.github.raw+json' "$files/$1" > "$1"; }
+          mkdir -p assets/dragons .github
+          version=$(gh api "$files/README.md" --jq .sha)
+          fetch README.md; fetch assets/dragons/list.txt; fetch .github/dragon-of-the-day.sh
+          # the films themselves are not needed here, only the knowledge that they exist
+          gh api "$files/assets/dragons" --jq '.[].name' | while read -r f; do [ -e "assets/dragons/$f" ] || echo x > "assets/dragons/$f"; done
+          cp README.md before.md
+          today=$(bash .github/dragon-of-the-day.sh README.md assets/dragons/list.txt "" "$WISH")
+          if cmp -s README.md before.md; then echo "$today is there already"; exit 0; fi
+          title=$(echo "${today%-v*}" | tr '-' ' ' | sed 's/\b./\u&/g')
+          gh api --method PUT "$files/README.md" -f message="Dragon of the day: $title" -f content="$(base64 -w0 README.md)" -f sha="$version" --jq '.commit.html_url'
