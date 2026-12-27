@@ -35,5 +35,5 @@ jobs:
           cp README.md before.md
           today=$(bash .github/dragon-of-the-day.sh README.md assets/dragons/list.txt "" "$WISH")
           if cmp -s README.md before.md; then echo "$today is there already"; exit 0; fi
-          title=$(echo "${today%-v*}" | tr '-' ' ' | sed 's/\b./\u&/g')
+          title=$(echo "${today%-v*}" | tr '-' ' ' | sed 's/\b./\u&/g; s/ Of / of /g')
           gh api --method PUT "$files/README.md" -f message="Dragon of the day: $title" -f content="$(base64 -w0 README.md)" -f sha="$version" --jq '.commit.html_url'

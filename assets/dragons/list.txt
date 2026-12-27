@@ -4,3 +4,4 @@ ember-heart-v1 | A black dragon with embers glowing between its scales grows out
 midnight-gold-v1 | A dragon in deep blue and gold grows out of its beating heart, first golden bones, then sapphire skin, then scales, and breathes golden fire
 wraith-v1 | A dragon of old bones rises from dust around a heart full of ghost fire, spreads burning wings and breathes pink fire
 driftwood-v1 | Pieces of driftwood drift together and turn into a dragon with wings of autumn leaves, which breathes golden light until the wind takes its leaves
+dragon-of-life-v1 | The Dragon of Life: a violet dragon grows out of its beating heart, first bones, then a skin of glass, then scales, and breathes out a glowing double helix
