@@ -1,4 +1,4 @@
-<!-- dragon of the day --><p align="center"><picture><source srcset="assets/dragons/ember-heart-v1.avif" type="image/avif"><img src="assets/dragons/ember-heart-v1.webp" alt="A black dragon with embers glowing between its scales grows out of its burning heart, takes wing and breathes amber and pink fire" width="846"></picture></p><!-- /dragon of the day -->
+<!-- dragon of the day --><p align="center"><picture><source srcset="assets/dragons/ember-heart-v2.avif" type="image/avif"><img src="assets/dragons/ember-heart-v2.webp" alt="A dragon grows out of its burning heart; its scales rise as golden coals and cool to black, it opens its eye, looks at you and breathes amber and pink fire" width="846"></picture></p><!-- /dragon of the day -->
 
 <h1 align="center"><img src="assets/Hi.gif" width="30px"> I'm Kartik J Hiremath</h1>
 <h3 align="center">Software engineer building observability for IBM Z and Power platforms.</h3>
