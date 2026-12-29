@@ -1,9 +1,9 @@
 # The dragons that take turns at the top of the profile, one a day, in this order.
 # One line each: name of the two files in this folder (name.avif and name.webp) | what the picture shows
-ember-heart-v4 | A dragon grows out of its burning heart: bull's horns with fire in their cracks, a hump of black shards, burnt wings and a stone club full of coals; its scales rise as golden coals and cool to black, it looks at you and breathes amber and pink fire
+dragon-of-life-v2 | The Dragon of Life: a violet dragon grows out of its beating heart; pearls open into scales, it looks at you, double threads of life stream from its wings, and it breathes out a glowing double helix
 wraith-v2 | A dragon of old bones rises from dust around a heart full of ghost fire, trails a long violet aura like silk and breathes pink fire
 midnight-gold-v3 | A dragon in deep blue and gold: liquid gold runs over its sapphire skin, rises as blades and cools into blue scales; it looks at you, veils of gold dust stream from its wings, and it breathes golden fire
+ember-heart-v5 | A dragon grows slowly out of its burning heart: ribs close around it, then muscles, glass and black scales, until the old bull of the volcano looks at you; it breathes amber and pink fire and goes back into its heart, layer by layer
 serpent-v1 | The long dragon of the East swims through the air with four legs: every scale begins as a drop of water, it opens its golden eye and looks at you, and a river streams around it while it breathes fire
-dragon-of-life-v2 | The Dragon of Life: a violet dragon grows out of its beating heart; pearls open into scales, it looks at you, double threads of life stream from its wings, and it breathes out a glowing double helix
 driftwood-v2 | Pieces of driftwood drift out of the dark, rest for a moment and find together as a dragon; an amber eye opens in the wood, rivers of autumn leaves stream from its wings, and it breathes golden light
 abyss-v1 | Rows of lights draw a dragon of the deep sea in the dark; its skin wakes cell by cell in blue and silver, it looks at you, arms of light stream behind its wings, and it breathes glowing plankton
