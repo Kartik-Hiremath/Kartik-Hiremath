@@ -3,7 +3,11 @@
 name: Dragon of the day
 on:
   schedule:
-    - cron: '41 18 * * *'   # 00:11 in India (GitHub may start it somewhat later)
+    # GitHub starts scheduled jobs late at times (four to seven hours in the first nights), so there are three starts a night.
+    # If the dragon of the day is there already, a later start changes nothing.
+    - cron: '41 18 * * *'   # 00:11 in India
+    - cron: '37 19 * * *'   # 01:07
+    - cron: '43 20 * * *'   # 02:13
   workflow_dispatch:
     inputs:
       dragon:
