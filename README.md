@@ -1,4 +1,4 @@
-<!-- dragon of the day --><p align="center"><picture><source srcset="assets/dragons/wraith-v2.avif" type="image/avif"><img src="assets/dragons/wraith-v2.webp" alt="A dragon of old bones rises from dust around a heart full of ghost fire, trails a long violet aura like silk and breathes pink fire" width="846"></picture></p><!-- /dragon of the day -->
+<!-- dragon of the day --><p align="center"><picture><source srcset="assets/dragons/midnight-gold-v3.avif" type="image/avif"><img src="assets/dragons/midnight-gold-v3.webp" alt="A dragon in deep blue and gold: liquid gold runs over its sapphire skin, rises as blades and cools into blue scales; it looks at you, veils of gold dust stream from its wings, and it breathes golden fire" width="846"></picture></p><!-- /dragon of the day -->
 
 <h1 align="center"><img src="assets/Hi.gif" width="30px"> I'm Kartik J Hiremath</h1>
 <h3 align="center">Software engineer building observability for IBM Z and Power platforms.</h3>
