@@ -1,6 +1,6 @@
 # The dragons that take turns at the top of the profile, one a day, in this order.
 # One line each: name of the two files in this folder (name.avif and name.webp) | what the picture shows
-ember-heart-v3 | A dragon grows out of its burning heart; its scales rise as golden coals and cool to black, its wings glow like leather in front of a fire, it opens its eye, looks at you and breathes amber and pink fire
+ember-heart-v4 | A dragon grows out of its burning heart: bull's horns with fire in their cracks, a hump of black shards, burnt wings and a stone club full of coals; its scales rise as golden coals and cool to black, it looks at you and breathes amber and pink fire
 wraith-v2 | A dragon of old bones rises from dust around a heart full of ghost fire, trails a long violet aura like silk and breathes pink fire
 midnight-gold-v3 | A dragon in deep blue and gold: liquid gold runs over its sapphire skin, rises as blades and cools into blue scales; it looks at you, veils of gold dust stream from its wings, and it breathes golden fire
 serpent-v1 | The long dragon of the East swims through the air with four legs: every scale begins as a drop of water, it opens its golden eye and looks at you, and a river streams around it while it breathes fire
