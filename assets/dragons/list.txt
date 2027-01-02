@@ -1,10 +1,10 @@
 # The dragons that take turns at the top of the profile, one a day, in this order.
 # One line each: name of the two files in this folder (name.avif and name.webp) | what the picture shows
+abyss-v2 | A dragon of the deep sea: a skeleton of glass grows out of a heart like a jellyfish, golden nerves and clear muscles follow, then a blue skin wakes cell by cell; it breathes light
 wraith-v3 | A dragon of old bones rises from dust around a heart full of ghost fire; violet fire wakes in its chest and trails from its torn wings, then bone after bone turns to dust again
 dragon-of-life-v3 | The Dragon of Life: pearly bones grow slowly out of a living heart, wine-red muscles and a skin of violet glass close over them, pearls open into scales; it looks at you, breathes a ladder of light and goes back into its heart
 midnight-gold-v4 | A golden king: golden bones and enamel-blue muscles grow slowly out of a heart like a jewel, liquid gold rises as scales, horns like a lyre and two long tail feathers; it breathes golden fire
 geode-v1 | A dragon of stone on four legs: sand rises from the ground and becomes its quartz bones, agate becomes muscle, crystals close into a hide; it opens wings of agate, breathes pink fire and runs back into its heart as sand
-ember-heart-v5 | A dragon grows slowly out of its burning heart: ribs close around it, then muscles, glass and black scales, until the old bull of the volcano looks at you; it breathes amber and pink fire and goes back into its heart, layer by layer
 driftwood-v3 | Old driftwood gathers slowly around a small glowing heart and becomes a dragon with antlers and wings of autumn leaves; at the end the wood lies like a nest around the heart
+ember-heart-v6 | A dragon grows slowly out of its burning heart: ribs close around it, then muscles, glass and black scales, until the old bull of the volcano looks at you; it breathes amber and pink fire and goes back into its heart, layer by layer
 serpent-v2 | The long dragon of the East: a wave of ribs grows out of its heart, red muscles run along its body, drops of water become scales; it swims with a mane of fire and ribbons of water beside it
-abyss-v2 | A dragon of the deep sea: a skeleton of glass grows out of a heart like a jellyfish, golden nerves and clear muscles follow, then a blue skin wakes cell by cell; it breathes light
