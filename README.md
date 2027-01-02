@@ -1,4 +1,4 @@
-<!-- dragon of the day --><p align="center"><picture><source srcset="assets/dragons/serpent-v2.avif" type="image/avif"><img src="assets/dragons/serpent-v2.webp" alt="The long dragon of the East: a wave of ribs grows out of its heart, red muscles run along its body, drops of water become scales; it swims with a mane of fire and ribbons of water beside it" width="846"></picture></p><!-- /dragon of the day -->
+<!-- dragon of the day --><p align="center"><picture><source srcset="assets/dragons/driftwood-v3.avif" type="image/avif"><img src="assets/dragons/driftwood-v3.webp" alt="Old driftwood gathers slowly around a small glowing heart and becomes a dragon with antlers and wings of autumn leaves; at the end the wood lies like a nest around the heart" width="846"></picture></p><!-- /dragon of the day -->
 
 <h1 align="center"><img src="assets/Hi.gif" width="30px"> I'm Kartik J Hiremath</h1>
 <h3 align="center">Software engineer building observability for IBM Z and Power platforms.</h3>
