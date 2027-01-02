@@ -1,4 +1,4 @@
-<!-- dragon of the day --><p align="center"><picture><source srcset="assets/dragons/ember-heart-v6.avif" type="image/avif"><img src="assets/dragons/ember-heart-v6.webp" alt="A dragon grows slowly out of its burning heart: ribs close around it, then muscles, glass and black scales, until the old bull of the volcano looks at you; it breathes amber and pink fire and goes back into its heart, layer by layer" width="846"></picture></p><!-- /dragon of the day -->
+<!-- dragon of the day --><p align="center"><picture><source srcset="assets/dragons/ember-heart-v7.avif" type="image/avif"><img src="assets/dragons/ember-heart-v7.webp" alt="A dragon grows slowly out of its burning heart: ribs close around it, then muscles, glass and black scales, until the old bull of the volcano looks at you; it breathes amber and pink fire and goes back into its heart, layer by layer" width="846"></picture></p><!-- /dragon of the day -->
 
 <h1 align="center"><img src="assets/Hi.gif" width="30px"> I'm Kartik J Hiremath</h1>
 <h3 align="center">Software engineer building observability for IBM Z and Power platforms.</h3>
